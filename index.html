@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17152b">
+<title>Reyes por Morosini | El correo mágico de Oriente</title>
+<style>
+:root{--night:#17152b;--night2:#24203d;--gold:#f2cf83;--gold2:#c99543;--cream:#fff7e8;--muted:#d7cce5;--rose:#d58b8b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#40345f 0,#211d3b 40%,#121120 100%);color:var(--cream);font-family:Georgia,"Times New Roman",serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;background-image:radial-gradient(2px 2px at 20px 30px,#fff 50%,transparent 55%),radial-gradient(1px 1px at 90px 80px,#ffe7a9 50%,transparent 55%),radial-gradient(1.5px 1.5px at 150px 150px,#fff 50%,transparent 55%);background-size:190px 190px,230px 230px,270px 270px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.2}to{opacity:.65}}
+.wrap{width:min(1080px,92%);margin:auto;position:relative}.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0;color:var(--gold);font:600 12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}.seal{border:1px solid #9b7947;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:21px}
+.hero{text-align:center;padding:38px 0 30px}.eyebrow{color:var(--gold);font:600 11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase}.hero h1{font-size:clamp(39px,7vw,76px);line-height:.98;margin:17px auto 12px;color:#ffe5ad;text-shadow:0 4px 30px #d59b4d55;font-weight:normal}.hero p{color:var(--muted);font-size:18px;line-height:1.6;max-width:650px;margin:0 auto}
+.moon{font-size:55px;display:block;margin:18px auto 5px;filter:drop-shadow(0 0 22px #f8d78b88);animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px)}}
+.panel{background:linear-gradient(145deg,#282341eF,#1b1930f2);border:1px solid #8d714b88;border-radius:24px;box-shadow:0 20px 60px #0005;padding:clamp(20px,4vw,36px);margin:25px auto}
+.count-title{text-align:center;color:var(--gold);font:600 11px Arial,sans-serif;letter-spacing:3px}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:570px;margin:20px auto 8px}.unit{background:#151426;border:1px solid #66543f;border-radius:15px;padding:16px 8px;text-align:center}.num{font:normal clamp(28px,6vw,44px) Arial,sans-serif;color:#ffe2a0;display:block;font-variant-numeric:tabular-nums}.unit small{font:10px Arial,sans-serif;color:#c9b9a0;letter-spacing:2px}.date-note{text-align:center;color:#bdb1cb;font:12px Arial,sans-serif}
+.section-title{text-align:center;color:var(--gold);font-size:30px;font-weight:normal;margin:0 0 8px}.section-sub{text-align:center;color:var(--muted);font:14px Arial,sans-serif;line-height:1.6;margin:0 auto 25px;max-width:600px}
+.kings{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.king{background:#171629;border:1px solid #68543d;border-radius:18px;padding:18px 10px;text-align:center}.king .emoji{font-size:42px;display:block;margin-bottom:8px;filter:drop-shadow(0 5px 12px #e0b35b44)}.king b{display:block;color:#ffe0a0;font-size:19px;font-weight:normal}.king small{display:block;color:#c6b9cf;font:11px Arial,sans-serif;margin-top:5px}
+form{max-width:650px;margin:auto}.field{margin:17px 0}.field label{display:block;color:#f5dca9;font:600 12px Arial,sans-serif;letter-spacing:1px;margin-bottom:8px}input[type=text],textarea{width:100%;background:#121222;border:1px solid #756044;border-radius:12px;color:#fff7e8;padding:14px;font:16px Arial,sans-serif;outline:none}textarea{min-height:110px;resize:vertical}input:focus,textarea:focus{border-color:var(--gold)}
+.upload{border:1px dashed #b9955e;border-radius:16px;padding:20px;text-align:center;background:#171629;cursor:pointer;display:block}.upload strong{display:block;color:#ffe0a0;font-size:16px;margin:5px}.upload span{font:12px Arial,sans-serif;color:#bdb1cb}.upload input{display:none}.preview{display:none;max-width:100%;max-height:240px;object-fit:contain;border-radius:12px;margin:15px auto 0}.check{display:flex;gap:10px;align-items:flex-start;color:#cfc5d8;font:12px/1.5 Arial,sans-serif;margin:18px 0}.check input{margin-top:2px;accent-color:#c99a51}
+.btn{border:0;border-radius:999px;background:linear-gradient(135deg,#f6dda0,#c18a3e);color:#291e27;padding:15px 25px;font:bold 14px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;box-shadow:0 8px 25px #d8a64c33;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}.center{text-align:center}
+.counterbox{text-align:center}.bigcount{font:normal 52px Arial,sans-serif;color:#ffe0a0;margin:7px}.counterhint{font:12px Arial,sans-serif;color:#bdb1cb}
+footer{text-align:center;padding:35px 0 50px;color:#b9acc8;font:12px/1.8 Arial,sans-serif}.footerstar{color:var(--gold);font-size:20px}
+#magic{position:fixed;inset:0;background:#100f20f5;z-index:20;display:none;place-items:center;padding:20px;text-align:center;overflow:hidden}#magic.show{display:grid}#magic .content{position:relative;z-index:2;max-width:540px;animation:appear .8s ease both}#magic .kingbig{font-size:100px;display:block;animation:kingpop 1.1s cubic-bezier(.2,1.5,.5,1) both;filter:drop-shadow(0 0 25px #f6d58b66)}#magic h2{font-size:clamp(30px,6vw,48px);font-weight:normal;color:#ffe0a0;margin:12px 0}#magic p{font:16px/1.7 Arial,sans-serif;color:#eee2f3}.magicstars{position:absolute;inset:0;background-image:radial-gradient(3px 3px at 15% 25%,#ffe8a8 50%,transparent 55%),radial-gradient(2px 2px at 75% 20%,#fff 50%,transparent 55%),radial-gradient(3px 3px at 80% 75%,#f8d78b 50%,transparent 55%),radial-gradient(2px 2px at 25% 80%,#fff 50%,transparent 55%);animation:twinkle 1.5s infinite alternate}.envelope{font-size:58px;animation:fly 2.1s ease-in-out both}@keyframes fly{0%{transform:translate(-120vw,80vh) rotate(-30deg) scale(.3);opacity:0}45%{opacity:1}100%{transform:translate(0,0) rotate(0) scale(1)}}@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}@keyframes kingpop{from{transform:scale(.1) rotate(-20deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}.hidden{display:none!important}
+@media(max-width:560px){.topbar{font-size:9px;letter-spacing:1px}.hero{padding-top:20px}.kings{gap:7px}.king{padding:14px 5px}.king .emoji{font-size:33px}.king b{font-size:16px}.king small{font-size:9px}.panel{border-radius:18px}.countdown{gap:6px}.unit{padding:12px 3px}}
+
+/* EXPERIENCIA ANIMADA PREMIUM */
+:root{--glow:#ffe7a8}
+body{background-size:200% 200%;animation:skyDrift 22s ease-in-out infinite alternate}
+@keyframes skyDrift{0%{background-position:0% 0%}100%{background-position:100% 100%}}
+body:after{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 15% 35%,#9a72c522,transparent 34%),radial-gradient(ellipse at 85% 65%,#d6a34b18,transparent 30%);animation:nebula 16s ease-in-out infinite alternate}
+@keyframes nebula{to{transform:translate(3%, -2%) scale(1.08);opacity:.65}}
+.topbar{animation:dropIn .9s .1s both}
+@keyframes dropIn{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:none}}
+.hero{position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;width:min(520px,85vw);height:240px;left:50%;top:38%;transform:translate(-50%,-50%);z-index:-1;background:radial-gradient(ellipse,#e7bd6a1c,transparent 68%);filter:blur(8px);animation:heroGlow 5s ease-in-out infinite alternate}
+@keyframes heroGlow{to{opacity:.45;transform:translate(-50%,-50%) scale(1.2)}}
+.hero h1{animation:titleReveal 1.15s cubic-bezier(.2,.8,.2,1) both;animation-delay:.2s}
+.hero p{animation:fadeUp 1s .65s both}
+@keyframes titleReveal{from{opacity:0;transform:translateY(28px) scale(.96);letter-spacing:5px;filter:blur(8px)}to{opacity:1;transform:none;letter-spacing:normal;filter:blur(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.seal{position:relative;animation:sealPulse 3s ease-in-out infinite;box-shadow:0 0 0 0 #f2cf8340}
+@keyframes sealPulse{50%{box-shadow:0 0 0 8px #f2cf8300,0 0 24px #f2cf8366;transform:rotate(12deg)}}
+.panel{position:relative;overflow:hidden;transition:transform .45s ease,border-color .45s ease,box-shadow .45s ease}
+.panel:before{content:"";position:absolute;top:-80%;left:-45%;width:32%;height:260%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,#fff2,transparent);transition:left .9s ease;pointer-events:none}
+.panel:hover:before{left:125%}
+.panel:hover{border-color:#d5b16f99;box-shadow:0 25px 75px #0007,0 0 28px #e9c77b12}
+.reveal{opacity:0;transform:translateY(34px) scale(.985);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+.king{position:relative;overflow:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),background .45s,border-color .45s;transform-style:preserve-3d}
+.king:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,#f4d58b20,transparent 65%);opacity:0;transition:opacity .4s;pointer-events:none}
+.king:hover{transform:translateY(-9px) rotateX(3deg);background:#211e38;border-color:#d9b56f;box-shadow:0 16px 30px #0005}
+.king:hover:after{opacity:1}.king .emoji{transition:transform .5s cubic-bezier(.2,1.5,.5,1),filter .5s}
+.king:hover .emoji{transform:translateY(-5px) scale(1.16) rotate(-8deg);filter:drop-shadow(0 0 17px #f4d58b99)}
+.unit{transition:transform .3s,border-color .3s,box-shadow .3s}.unit:hover{transform:translateY(-5px);border-color:#d8b36d;box-shadow:0 10px 24px #0004}
+.num{transition:color .25s,text-shadow .25s}.unit:hover .num{color:#fff4cb;text-shadow:0 0 18px #f5d58c88}
+.btn{position:relative;overflow:hidden;isolation:isolate;transition:transform .3s,filter .3s,box-shadow .3s}
+.btn:before{content:"";position:absolute;z-index:-1;inset:0;transform:translateX(-120%) skewX(-20deg);background:linear-gradient(90deg,transparent,#fff9,transparent);transition:transform .7s}
+.btn:hover:before{transform:translateX(120%) skewX(-20deg)}
+.btn:hover{box-shadow:0 10px 35px #e3b85b66;transform:translateY(-3px) scale(1.025)}
+.upload{transition:transform .3s,border-color .3s,background .3s}.upload:hover{transform:translateY(-3px);border-color:#f2cf83;background:#201d38}
+input:focus,textarea:focus{box-shadow:0 0 0 4px #f2cf8320}
+.moon{animation:float 4s ease-in-out infinite,moonGlow 3s ease-in-out infinite alternate}
+@keyframes moonGlow{to{filter:drop-shadow(0 0 34px #f8d78bcc)}}
+.shooting-star{position:fixed;z-index:0;top:12%;left:-15%;width:120px;height:2px;pointer-events:none;opacity:0;background:linear-gradient(90deg,transparent,#fff8d9,transparent);transform:rotate(-25deg);animation:shoot 8s linear infinite}
+.shooting-star.two{top:38%;animation-delay:4.2s;animation-duration:10s;transform:rotate(-18deg) scale(.7)}
+@keyframes shoot{0%,78%{opacity:0;transform:translate(0,0) rotate(-25deg)}80%{opacity:1}90%{opacity:.8;transform:translate(125vw,55vh) rotate(-25deg)}100%{opacity:0;transform:translate(130vw,58vh) rotate(-25deg)}}
+#magic{background:radial-gradient(circle at 50% 48%,#4a3b65 0,#171329 48%,#090914 100%);backdrop-filter:blur(8px)}
+#magic.show{animation:portalIn .7s cubic-bezier(.16,1,.3,1) both}
+@keyframes portalIn{from{opacity:0;clip-path:circle(0% at 50% 50%);filter:blur(12px)}to{opacity:1;clip-path:circle(150% at 50% 50%);filter:blur(0)}}
+#magic .content{animation:contentBloom 1s .25s cubic-bezier(.2,.8,.2,1) both}
+@keyframes contentBloom{from{opacity:0;transform:translateY(30px) scale(.86);filter:blur(7px)}to{opacity:1;transform:none;filter:blur(0)}}
+#magic .kingbig{animation:kingpop 1.2s .45s cubic-bezier(.2,1.6,.4,1) both,kingGlow 2.5s 1.5s ease-in-out infinite alternate}
+@keyframes kingGlow{to{filter:drop-shadow(0 0 38px #f6d58bcc);transform:translateY(-7px)}}
+.magicstars{background-image:radial-gradient(3px 3px at 15% 25%,#ffe8a8 50%,transparent 55%),radial-gradient(2px 2px at 75% 20%,#fff 50%,transparent 55%),radial-gradient(3px 3px at 80% 75%,#f8d78b 50%,transparent 55%),radial-gradient(2px 2px at 25% 80%,#fff 50%,transparent 55%);animation:twinkle 1.5s infinite alternate,starZoom 12s linear infinite}
+@keyframes starZoom{to{background-position:50px 40px,-30px 60px,60px -40px,-50px -30px}}
+.envelope{filter:drop-shadow(0 0 20px #f3d18d66);animation:fly 2.1s cubic-bezier(.2,.8,.2,1) both,letterWiggle 2.8s 2.1s ease-in-out infinite}
+@keyframes letterWiggle{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(4deg)}}
+.flytrail{position:absolute;z-index:1;left:50%;top:48%;font-size:clamp(18px,3vw,30px);color:#ffe7a8;text-shadow:0 0 18px #f4d58b;pointer-events:none;animation:burst 1.5s ease-out forwards}
+@keyframes burst{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}20%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.5) rotate(35deg)}}
+#closeMagic{margin-top:10px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* NUEVA CAPA CINEMATOGRÁFICA: cielo vivo, caravana y portal de Oriente */
+.hero{padding-bottom:48px}
+.hero:after{content:"🐪　🐪　🐪";display:block;position:relative;margin:28px auto 0;width:max-content;max-width:100%;font-size:clamp(25px,5vw,42px);letter-spacing:8px;filter:drop-shadow(0 7px 10px #0008);animation:caravan 7s ease-in-out infinite}
+@keyframes caravan{0%,100%{transform:translateX(-12px) translateY(0)}50%{transform:translateX(12px) translateY(-7px)}}
+.moon{position:relative;animation:moonFloat 5s ease-in-out infinite,moonGlow 3s ease-in-out infinite alternate}
+@keyframes moonFloat{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-14px) rotate(7deg)}}
+@keyframes moonGlow{to{filter:drop-shadow(0 0 34px #ffe7a8)}}
+.king{animation:cardFloat 5s ease-in-out infinite;}
+.king:nth-child(2){animation-delay:.7s}.king:nth-child(3){animation-delay:1.4s}
+@keyframes cardFloat{0%,100%{translate:0 0}50%{translate:0 -5px}}
+.countdown .unit{animation:countPulse 4s ease-in-out infinite;}
+.countdown .unit:nth-child(2){animation-delay:.4s}.countdown .unit:nth-child(3){animation-delay:.8s}.countdown .unit:nth-child(4){animation-delay:1.2s}
+@keyframes countPulse{0%,85%,100%{box-shadow:0 0 0 #f2cf8300}92%{box-shadow:0 0 22px #f2cf8340}}
+.shooting-star{position:fixed;top:12%;left:-15%;width:130px;height:2px;z-index:0;pointer-events:none;background:linear-gradient(90deg,transparent,#fff4c5,transparent);transform:rotate(-25deg);animation:shoot 8s linear infinite;filter:drop-shadow(0 0 6px #ffe6a0)}
+.shooting-star.two{top:35%;animation-delay:4.2s;animation-duration:10s;opacity:.65}
+@keyframes shoot{0%{translate:0 0;opacity:0}4%{opacity:1}13%{translate:125vw 45vh;opacity:0}100%{translate:125vw 45vh;opacity:0}}
+.sky-lantern{position:fixed;bottom:-70px;z-index:0;pointer-events:none;font-size:24px;opacity:0;filter:drop-shadow(0 0 12px #f5d58b);animation:lanternRise var(--duration) linear infinite;animation-delay:var(--delay)}
+@keyframes lanternRise{0%{transform:translate3d(0,0,0) rotate(-8deg) scale(.7);opacity:0}12%{opacity:.8}80%{opacity:.65}100%{transform:translate3d(var(--drift),-115vh,0) rotate(12deg) scale(1.15);opacity:0}}
+#magic:before{content:"";position:absolute;width:min(78vw,620px);aspect-ratio:1;border:1px solid #f5d58b66;border-radius:50%;box-shadow:0 0 35px #f5d58b33,inset 0 0 35px #f5d58b22;animation:portalSpin 18s linear infinite}
+#magic:after{content:"";position:absolute;width:min(62vw,480px);aspect-ratio:1;border:1px dashed #ffe7a888;border-radius:50%;animation:portalSpin 28s linear infinite reverse}
+@keyframes portalSpin{to{transform:rotate(360deg)}}
+#magic .content{max-width:570px}
+#magic .envelope{font-size:clamp(60px,12vw,100px);animation:letterJourney 2.4s cubic-bezier(.18,.8,.25,1) both,letterHover 3s 2.5s ease-in-out infinite}
+@keyframes letterJourney{0%{opacity:0;transform:translate(-80vw,45vh) rotate(-35deg) scale(.25)}45%{opacity:1;transform:translate(12vw,-10vh) rotate(18deg) scale(1.25)}75%{transform:translate(-5vw,3vh) rotate(-8deg) scale(.9)}100%{opacity:1;transform:translateY(0) rotate(0) scale(1)}}
+@keyframes letterHover{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.magic-comet{position:absolute;left:var(--x);top:var(--y);font-size:var(--size);color:#ffe7a8;pointer-events:none;opacity:0;text-shadow:0 0 12px #f5d58b;animation:cometDrift var(--time) ease-in-out var(--wait) infinite}
+@keyframes cometDrift{0%,100%{opacity:0;transform:translate(0,20px) scale(.4) rotate(0)}25%{opacity:1}70%{opacity:.8;transform:translate(var(--mx),-90px) scale(1.2) rotate(35deg)}90%{opacity:0}}
+.upload{transition:transform .3s,box-shadow .3s,border-color .3s}.upload:hover{transform:scale(1.015);border-color:#ffe7a8;box-shadow:0 0 25px #f2cf8322}
+.btn{animation:buttonBreath 3.5s ease-in-out infinite}
+@keyframes buttonBreath{0%,100%{box-shadow:0 8px 25px #d8a64c33}50%{box-shadow:0 8px 34px #d8a64c77,0 0 0 6px #d8a64c0c}}
+@media(max-width:560px){.hero:after{letter-spacing:1px}.king{animation:none}}
+
+</style>
+</head>
+<body>
+<div class="shooting-star" aria-hidden="true"></div><div class="shooting-star two" aria-hidden="true"></div>
+<header class="wrap topbar"><span>✦ Una tradición de nuestro barrio ✦</span><span class="seal">★</span><span>Morosini · Salta</span></header>
+<main class="wrap">
+<section class="hero">
+  <span class="eyebrow">El correo mágico de Oriente</span>
+  <span class="moon">☾</span>
+  <h1>Reyes por<br>Morosini</h1>
+  <p>Hay deseos que merecen llegar muy lejos. Prepará tu carta y dejá que la magia encuentre su camino hasta los Reyes Magos.</p>
+</section>
+<section class="panel">
+  <div class="count-title">LA NOCHE MÁS ESPERADA SE ACERCA</div>
+  <h2 class="section-title" style="margin-top:10px">Cuenta regresiva para el 6 de enero</h2>
+  <div class="countdown" aria-label="Cuenta regresiva">
+    <div class="unit"><span class="num" id="days">--</span><small>DÍAS</small></div>
+    <div class="unit"><span class="num" id="hours">--</span><small>HORAS</small></div>
+    <div class="unit"><span class="num" id="minutes">--</span><small>MINUTOS</small></div>
+    <div class="unit"><span class="num" id="seconds">--</span><small>SEGUNDOS</small></div>
+  </div>
+  <div class="date-note">6 de enero de 2027 · ¡Que nunca se pierda la ilusión!</div>
+</section>
+<section class="panel">
+  <h2 class="section-title">Los tres viajeros de Oriente</h2>
+  <p class="section-sub">Tres Reyes, una misma ilusión y un buzón esperando recibir tus palabras.</p>
+  <div class="kings">
+    <div class="king"><span class="emoji">👑</span><b>Melchor</b><small>Sabiduría y esperanza</small></div>
+    <div class="king"><span class="emoji">🌟</span><b>Gaspar</b><small>Ilusión y alegría</small></div>
+    <div class="king"><span class="emoji">✨</span><b>Baltasar</b><small>Generosidad y cariño</small></div>
+  </div>
+</section>
+<section class="panel" id="buzon">
+  <h2 class="section-title">El buzón mágico</h2>
+  <p class="section-sub">Con ayuda de una persona adulta, elegí una foto de tu carta. La imagen se mostrará solo en este dispositivo para crear la animación: esta demo no la envía ni la guarda en un servidor.</p>
+  <form id="letterForm">
+    <div class="field"><label for="childName">¿CÓMO TE LLAMÁS? (OPCIONAL)</label><input id="childName" type="text" maxlength="35" placeholder="Tu nombre o apodo"></div>
+    <div class="field"><label for="letterText">¿QUERÉS DEJARLES UN MENSAJITO? (OPCIONAL)</label><textarea id="letterText" maxlength="500" placeholder="Queridos Reyes Magos..."></textarea></div>
+    <div class="field"><label>TU FOTO DE LA CARTA</label><label class="upload" for="photo"><span style="font-size:30px">✉️</span><strong id="uploadTitle">Elegir una foto de mi carta</strong><span id="uploadHelp">Tocá aquí para seleccionar una imagen del celular</span><img id="preview" class="preview" alt="Vista previa temporal de tu carta"><input id="photo" type="file" accept="image/*"></label></div>
+    <label class="check"><input type="checkbox" id="adultCheck" required><span>Confirmo que estoy realizando este envío con la ayuda y autorización de una persona adulta responsable.</span></label>
+    <div class="center"><button class="btn" id="sendBtn" type="submit">Enviar mi carta a Oriente ✨</button></div>
+  </form>
+</section>
+
+<section class="center" style="padding:20px 0 35px">
+  <div style="font-size:32px;color:#f3d18d">☆</div>
+  <h2 class="section-title">Un deseo para nuestro barrio</h2>
+  <p class="section-sub" style="margin-bottom:15px">Que esta noche nos encuentre unidos, compartiendo sonrisas, ilusión y la alegría de una tradición que construimos entre todos.</p>
+</section>
+</main>
+<footer class="wrap"><div class="footerstar">✦ ✧ ✦</div><b style="color:#f3d18d">REYES POR MOROSINI</b><br>Una tradición hecha con cariño por los vecinos.<br>¡Nos encontramos el 6 de enero!</footer>
+<div id="magic" role="dialog" aria-modal="true" aria-labelledby="magicTitle">
+ <div class="magicstars"></div><div class="content">
+  <div class="envelope" id="flyEnvelope">✉️</div>
+  <span class="kingbig" id="kingEmoji">👑</span>
+  <h2 id="magicTitle">¡Tu carta llegó a Oriente!</h2>
+  <p id="magicMessage">Un Rey ha recibido tu mensaje.</p>
+  <p style="color:#f4d58b">Nunca dejes de soñar. ✨</p>
+  <button class="btn" id="closeMagic">Volver al portal</button>
+ </div>
+</div>
+<script>
+const target = new Date('2027-01-06T20:00:00-03:00').getTime();
+function tick(){let diff=Math.max(0,target-Date.now());const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff/3600000)%24,minutes:Math.floor(diff/60000)%60,seconds:Math.floor(diff/1000)%60};for(const [id,v] of Object.entries(vals))document.getElementById(id).textContent=String(v).padStart(2,'0')}
+tick();setInterval(tick,1000);
+// Aparición cinematográfica de secciones al entrar en pantalla.
+const revealTargets=[...document.querySelectorAll('main > .panel, main > .hero, main > section.center, footer')];
+revealTargets.forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=`${Math.min(i%3,2)*100}ms`});
+if('IntersectionObserver' in window){const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});revealTargets.forEach(el=>revealObserver.observe(el));}else revealTargets.forEach(el=>el.classList.add('visible'));
+
+const photo=document.getElementById('photo'), preview=document.getElementById('preview'), form=document.getElementById('letterForm');
+let objectUrl=null;
+photo.addEventListener('change',()=>{if(objectUrl)URL.revokeObjectURL(objectUrl);const file=photo.files[0];if(!file){preview.style.display='none';return}if(!file.type.startsWith('image/')){alert('Elegí un archivo de imagen.');photo.value='';return}objectUrl=URL.createObjectURL(file);preview.src=objectUrl;preview.style.display='block';document.getElementById('uploadTitle').textContent='¡Tu carta está lista!';document.getElementById('uploadHelp').textContent='La foto se procesa solo en este dispositivo.'});
+const kings=[{name:'Melchor',emoji:'👑',msg:'¡Melchor ha recibido tu carta! La guardará en su corazón y leerá tus deseos con mucha atención.'},{name:'Gaspar',emoji:'🌟',msg:'¡Gaspar ya conoce tus deseos! Una estrella ilumina el camino de tu carta hacia Oriente.'},{name:'Baltasar',emoji:'✨',msg:'¡Baltasar ha recibido tu carta! Te envía un abrazo enorme y te recuerda que nunca dejes de soñar.'}];
+form.addEventListener('submit',e=>{e.preventDefault();if(!document.getElementById('adultCheck').checked)return;const selected=kings[Math.floor(Math.random()*kings.length)];const name=document.getElementById('childName').value.trim();document.getElementById('kingEmoji').textContent=selected.emoji;document.getElementById('magicTitle').textContent=`¡${selected.name} ha recibido tu carta!`;document.getElementById('magicMessage').textContent=(name?name+', ':'')+selected.msg;document.getElementById('flyEnvelope').classList.remove('hidden');document.getElementById('magic').classList.add('show');
+ document.querySelectorAll('.flytrail').forEach(el=>el.remove());
+ ['✦','✧','✨','⭐','·','✦','✧'].forEach((glyph,i)=>{const s=document.createElement('span');s.className='flytrail';s.textContent=glyph;s.style.setProperty('--dx',`${Math.cos(i*.9)*170}px`);s.style.setProperty('--dy',`${Math.sin(i*.9)*150}px`);s.style.animationDelay=`${i*45}ms`;document.getElementById('magic').appendChild(s);});
+ // La foto nunca se transmite. Se libera la URL temporal y se limpia el selector.
+ if(objectUrl){URL.revokeObjectURL(objectUrl);objectUrl=null}preview.removeAttribute('src');preview.style.display='none';photo.value='';document.getElementById('uploadTitle').textContent='Elegir una foto de mi carta';document.getElementById('uploadHelp').textContent='Tocá aquí para seleccionar una imagen del celular';document.getElementById('letterText').value='';document.getElementById('childName').value='';document.getElementById('adultCheck').checked=false;
+});
+document.getElementById('closeMagic').addEventListener('click',()=>{document.getElementById('magic').classList.remove('show');document.getElementById('flyEnvelope').classList.add('hidden')});
+window.addEventListener('beforeunload',()=>{if(objectUrl)URL.revokeObjectURL(objectUrl)});
+
+// Cielo encantado: farolitos flotantes y destellos del portal.
+const sky=document.createElement('div');sky.setAttribute('aria-hidden','true');document.body.appendChild(sky);
+for(let i=0;i<8;i++){const l=document.createElement('span');l.className='sky-lantern';l.textContent=i%2?'✨':'🏮';l.style.left=(5+i*12)+'%';l.style.setProperty('--duration',(17+i*2)+'s');l.style.setProperty('--delay',(-i*2.7)+'s');l.style.setProperty('--drift',((i%2?1:-1)*(25+i*4))+'px');sky.appendChild(l)}
+const portal=document.getElementById('magic');
+for(let i=0;i<18;i++){const c=document.createElement('span');c.className='magic-comet';c.textContent=['✦','✧','⭐','✨'][i%4];c.style.setProperty('--x',(5+(i*37)%90)+'%');c.style.setProperty('--y',(8+(i*23)%82)+'%');c.style.setProperty('--size',(12+(i%4)*7)+'px');c.style.setProperty('--time',(3.5+(i%5)*.8)+'s');c.style.setProperty('--wait',(-i*.55)+'s');c.style.setProperty('--mx',((i%2?1:-1)*(20+(i%4)*13))+'px');portal.appendChild(c)}
+// Pequeño destello al tocar o hacer clic, sin interferir con los controles.
+document.addEventListener('pointerdown',e=>{if(e.target.closest('button,label,input,textarea'))return;const spark=document.createElement('span');spark.className='flytrail';spark.textContent='✧';spark.style.left=e.clientX+'px';spark.style.top=e.clientY+'px';spark.style.setProperty('--dx',(Math.random()*70-35)+'px');spark.style.setProperty('--dy','-55px');document.body.appendChild(spark);setTimeout(()=>spark.remove(),1600)});
+
+</script>
+</body></html>
